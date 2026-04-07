@@ -17,3 +17,15 @@ test-results/
 .flatpak-build/
 .flatpak-builder/
 build/flatpak/io.solidtime.Solidtime.local.yml
+
+# Claude Code
+.claude/*
+!.claude/CLAUDE.md
+!.claude/READMEPUBLISH.md
+
+# Build artifacts
+solidtime-linux*
+solidtime-mac*
+solidtime-windows*
+*.deb
+*.rpm
